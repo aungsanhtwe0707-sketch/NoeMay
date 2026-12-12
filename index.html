@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Special Person ❤️</title>
+    <style>
+        body {
+            background-color: #ffe6e6;
+            font-family: 'Pyidaungsu', sans-serif;
+            text-align: center;
+            color: #d6336c;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(214, 51, 108, 0.2);
+        }
+        h1 { font-size: 28px; margin-bottom: 10px; }
+        .heart { font-size: 50px; animation: beat 1s infinite; }
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        p { font-size: 16px; line-height: 1.8; color: #555; }
+        .btn {
+            background-color: #d6336c;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .btn:hover { background-color: #a61e4d; }
+        #secret-msg {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff0f3;
+            border-radius: 10px;
+            font-weight: bold;
+            color: #d6336c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heart">❤️</div>
+        <h1>မင်းအတွက် အမှတ်တရ</h1>
+        <p>မင်းနဲ့ စတွေ့ခဲ့တဲ့နေ့ကစပြီး ကိုယ့်ရဲ့ နေ့ရက်တိုင်းဟာ အဓိပ္ပာယ်တွေ ပြည့်နှက်လာခဲ့တယ်။ အမြဲတမ်း ကိုယ့်အနားမှာ ရှိနေပေးလို့ ကျေးဇူးတင်ပါတယ် ချစ်သူ...</p>
+        
+        <button class="btn" onclick="showMessage()">ဒီနေရာလေးကို နှိပ်ကြည့်ပါ 💌</button>
+        <div id="secret-msg">အရမ်းချစ်တယ်နော်! ဘယ်တော့မှ လက်မလွှတ်ဘူး ❤️</div>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById('secret-msg').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
